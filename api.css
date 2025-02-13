@@ -1,0 +1,87 @@
+body{
+    background-color: #fff;
+}
+#store-items{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    box-shadow: black;
+    margin: 40px;
+   font-size: medium;
+}
+#store-items div{
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    gap: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+#store-items img{
+    width: 200px;
+    height: 300px;
+}
+#store-items p a{
+    border-radius: 10px;
+    border: 1px solid black;
+    padding: 5px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+}
+.container{
+    text-align: center;
+    background-color: #ddd;
+    padding: 20px;
+    box-shadow: black;
+    /* position: fixed; */
+    /* z-index: 0; */
+    width: 98%;
+
+}
+#searchInput{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid white;
+    width: 300px;
+    font-size: large;
+}
+button{
+    color: #ddd;
+    background-color: black;
+    font-size: 16px;  
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 5px;
+}
+button:hover{
+    color: beige;
+}
+.clothing-item p a{
+    border-radius: 10px;
+    border: 1px solid black;
+    padding: 5px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+}
+.clothing-item img{
+    width: 350px;
+    font-size: medium;
+}
+footer{
+    text-align: center;
+    background-color: #ddd;
+    padding: 10px;
+}
+#login{
+    text-align: right;
+    cursor: pointer;
+    font-size: large;
+}
+#login a{
+    text-decoration: none;
+    color: black;
+}
+#login img{
+    width: 16px;
+}
